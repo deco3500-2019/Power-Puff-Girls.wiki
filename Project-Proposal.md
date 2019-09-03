@@ -21,9 +21,13 @@ For a project to succeed on a constraint time, planning is crucial. The plan pro
 </thead>
 <tbody>
   <tr>
-   <td>Design exploration</td>
+   <td rowspan="2">Design exploration</td>
    <td>Look at research conducted and find possible ideas<br/>Finalise Concept proposal</td>
    <td>Week 7</td>
+  </tr>
+  <tr>
+   <td>Make idea tangible</td>
+   <td>Make prototype</td>
   </tr>
 </tbody>
 </table>
