@@ -2,6 +2,11 @@ Welcome to the Power-Puff-Girls wiki!
 
 
 ---
+## Introduction
+
+## Domain / Problem Space
+
+## Design Opportunity / Concept
 
 ## Plan of Work
 For a project to succeed on a constraint time, planning is crucial. The plan provided below is an outline of how the team envisions the next weeks to go by. The phases are explained in further detail below and will be overlapping and working together. The current plan is to have two iterations, but there will still be room to iterate several times if this reveals as necessary. 
