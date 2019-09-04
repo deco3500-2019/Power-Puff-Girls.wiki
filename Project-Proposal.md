@@ -14,9 +14,9 @@ For a project to succeed on a constraint time, planning is crucial. The plan pro
 <table style="">
 <thead>
   <tr>
-   <td>Phase</td>
-   <td>Note</td>
-   <td>Week</td>
+   <th>Phase</th>
+   <th>Note</th>
+   <th>Week</th>
   </tr>
 </thead>
 <tbody>
