@@ -26,45 +26,33 @@ For a project to succeed on a constraint time, planning is crucial. The plan pro
    <td>Week 7</td>
   </tr>
   <tr>
-   <td>Make idea tangible</td>
-   <td>Make prototype</td>
+   <td>Make idea tangible<br/>Make prototype</td>
+   <td>Week 8</td>
+  </tr>
+  <tr>
+   <td rowspan="3">Construction</td>
+   <td>Test prototype<br/>Evaluate outcome<br/>Explain current progress in Stand up</td>
+   <td>Week 9</td>
+  </tr>
+  <tr>
+   <td>Refine the concept based on feedback</td>
+   <td>Week 10</td>
+  </tr>
+  <tr>
+    <td>Test prototype<br/>Evaluate outcome<br/>Explain current progress in Stand up</td>
+    <td>Week 11</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Finalise</td>
+    <td>Finalise proof-of-concept<br/>If there is time and it feels useful; Test one last time</td>
+    <td>Week 12</td>
+  </tr>
+  <tr>
+    <td>Finalise</td>
+    <td>Week 13</td>
   </tr>
 </tbody>
 </table>
-`Following should be included in the table`
-
-Week 7
-Design exploration
-Make idea tangible
-Make prototype
-
-Week 8
-Construction
-Test prototype
-Evaluate outcome
-Explain current progress in Stand up
-
-Week 9
-Construction 
-Refine the concept based on feedback
-
-Week 10
-Construction
-Test prototype
-Evaluate outcome
-Explain current progress in Stand up
-
-Week 11
-Finalise 
-Finalise proof-of-concept
-If there is time and it feels useful; Test one last time
-
-Week 12
-Finalise
-Finalise 
-
-Week 13
-`---`
 
 ### Design exploration
 From the past weeks, a research foundation, including interviews, looking at previous papers on the domain and analysing existing solutions, has already been made. This is what is being used when exploring ideas. This phase is to put all of the relevant research into concepts and ideas. It will include connecting the ideas up to existing solutions research and reveal pros and cons that could potentially relate to the new ideas as well. Ideation and affinity diagrams should be a big part of this phase. 
