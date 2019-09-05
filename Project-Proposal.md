@@ -23,6 +23,20 @@ This proposal considers food waste on the consumer level, specifically targeting
 According to the same study(Quested et al., 2011), in the UK - a high-income nation - single person households waste more food than the national average. We are targeting food waste that can be avoided in individuals. 
 
 ### Background on Persuasive Technology
+The aim of our project is to motivate users to incorporate consistent and conscious actions in relation to their food handling and waste management into their routine. To work toward such a goal our design must be able to inspire spontaneous change in the users. In order to attempt changing human behaviour, it is imperative that we explore the factors we must consider. 
+   
+Persuasive technology, according to Fogg’s Behaviour Model (Fogg, 2009), is about learning to automate human behaviour. The factors that influence situations for behaviour change in people are:
+1. Motivation
+2. An ability to perform the behaviour and
+3. Triggers for that behaviour
+
+These three events must occur, in the user, all at once through technological stimulation for behaviour change to successfully take place. The behaviour that we intend to introduce is good food handling practises in order to curb personal food waste. This model provides us with a foundational guide in that endeavour. We must understand user motivations and triggers and assess appropriately that they are able to perform these actions. It is possible to investigate motivations and triggers through observations and interviews. 
+
+When designing a mobile persuasive systems, we as designers should enquire and understand the reason behind food waste behaviours that we are targeting. Makuochi’s implementation of a mobile web-based persuasive system in developing countries in Africa (Nkwo, 2019), indicated how design plays a significant role in boosting positive waste management behaviours and protect the environment. Behaviour change in users should also be spontaneous and enduring, since simply force the user to comply with rules will not be as efficient and its effects will be short term. 
+
+Moreover, a social persuasive system could provoke reflection and shift in behaviours in target user group (Thieme et al., 2012). An effective result has been identified by Thieme et al. in the “BinCam” system. That system utilised social media to raise awareness amongst users : a user could see their own and other participants’ food waste behaviours to foster a sense of membership within that particular social group and encourage responsibility that was socially motivated. 
+
+Therefore, in our project we will take all aspects of technology, social influence and human persuasion into consideration to achieve our goal. In the following section, we detail key insights from our initial inquiry interviews.
 
 ### Initial Inquiry - Interviews and Probe
 
