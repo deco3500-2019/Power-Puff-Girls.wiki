@@ -137,9 +137,9 @@ Some of the features that we have proposed already exist in other apps as seen i
 The target audience for our concept is dedicated individuals - people who are already interested in limiting/controlling their own food waste. The reason for this is because we decided on a concept that helps users reduce food waste and not one that aims to change how people feel about the same; This would be considerably more challenging and inquiry would take much longer, we are pressed for time since the project is only a semester-long. In short, our concept is not about recruiting and will therefore not be useful for individuals who have no interest in food waste reduction, to begin with. Lastly, we wanted to target people who reside in homes and have a smartphone (as this is required to use applications). University students are easily available to us for testing; We have decided to target them in user tests but the concept is intended to be usable for everyone who meets the aforementioned qualities. When thinking about age, it becomes natural that the starting age that we are aiming at are 18 (or at the very least the youngest age at which individuals are responsible for their own meals) and above since this is when people usually move to their own residence.
 
 ## Plan of Work
-For a project to succeed on a constraint time, planning is crucial. The plan provided below is an outline of how the team envisions the next weeks to go by. The phases are explained in further detail below and will be overlapping and working together. The current plan is to have two iterations, but there will still be room to iterate several times if this reveals as necessary. 
+For a project to succeed with a time constraint, planning is crucial. The plan provided below is an outline of how the team envisions the next weeks to go by. The phases are explained in further detail below and will be overlapping and working together. The current plan is to have two iterations, but there will still be room to iterate more times if necessary. 
 
-<table style="">
+<table>
 <thead>
   <tr>
    <th>Phase</th>
@@ -150,7 +150,7 @@ For a project to succeed on a constraint time, planning is crucial. The plan pro
 <tbody>
   <tr>
    <td rowspan="2">Design exploration</td>
-   <td>Look at research conducted and find possible ideas<br/>Finalise Concept proposal</td>
+   <td>Look at research conducted and find possible ideas<br/><strong>Key Milestone: Concept proposal</strong></td>
    <td>Week 7</td>
   </tr>
   <tr>
@@ -159,7 +159,7 @@ For a project to succeed on a constraint time, planning is crucial. The plan pro
   </tr>
   <tr>
    <td rowspan="3">Construction</td>
-   <td>Test prototype<br/>Evaluate outcome<br/>Explain current progress in Stand up</td>
+   <td>Test prototype<br/>Evaluate outcome<br/><strong>Key Milestone: Explain current progress in Stand up</strong></td>
    <td>Week 9</td>
   </tr>
   <tr>
@@ -167,7 +167,7 @@ For a project to succeed on a constraint time, planning is crucial. The plan pro
    <td>Week 10</td>
   </tr>
   <tr>
-    <td>Test prototype<br/>Evaluate outcome<br/>Explain current progress in Stand up</td>
+    <td>Test prototype<br/>Evaluate outcome<br/><strong>Key Milestone: Explain current progress in Stand up</strong></td>
     <td>Week 11</td>
   </tr>
   <tr>
@@ -176,30 +176,47 @@ For a project to succeed on a constraint time, planning is crucial. The plan pro
     <td>Week 12</td>
   </tr>
   <tr>
-    <td>Finalise</td>
+    <td><strong>Key Milestone: Design Prototype</strong></td>
     <td>Week 13</td>
   </tr>
 </tbody>
 </table>
 
 ### Design exploration
-From the past weeks, a research foundation, including interviews, looking at previous papers on the domain and analysing existing solutions, has already been made. This is what is being used when exploring ideas. This phase is to put all of the relevant research into concepts and ideas. It will include connecting the ideas up to existing solutions research and reveal pros and cons that could potentially relate to the new ideas as well. Ideation and affinity diagrams should be a big part of this phase. 
+Over the weeks we have been working on this project, we have created a research foundation that includes: 
+- Initial inquiry interviews and Probes, 
+- Reading through peer reviewed sources of information on the domain and 
+- Analysing existing solutions 
+This foundation will be used when exploring ideas. This phase is to generate and access relevant research to create concepts and ideas. It will include connecting the ideas to salient features from existing solutions and apply critiques of those solutions to inspire new ideas. Conducting ideation sessions and creating affinity diagrams are a big part of this phase.
+ 
 ### Construct
-The constructing part will consist of four different parts; prototype, test, evaluate and refine. This is a part of creating a proof-of-concept and iterating through early and later stages of the idea. These four parts builds up to be one iteration, and the team can walk through this iteration as many times as necessary. There is planned for 2-3 prototypes, but the team would have to adapt to this as it is clear how comprehensive prototyping and testing is for the specific concept. 
+The construction phase will consist of four distinct processes: 
+1. Prototyping 
+2. Testing 
+3. Evaluation and Analysis
+4. Design Review 
+This is a part of creating a proof-of-concept prototype and iterating through early and later stages of the idea. These four parts builds up to be one iterative design cycle, and the team can go through this cycle as many times as is possible within the time frame. We have planned for two to three prototypes, but the team would have to adapt this plan to circumstances as it becomes apparent how comprehensive the prototyping and testing must be for the proposed concept. 
+
 **Prototype**
-Prototyping will include making the ideas come to life. The level and quality of the prototype will depend on where the team is at that stage and the difficulties in making the desired concept. The prototype needs to eventually have a sufficient level to be able to test it on the specific context. It is important to consider the aim and scope of the prototype, and to determine technology and platform for the prototype. 
+Prototyping will involve implementing the ideas. The level and quality of the prototype will depend on where the team is at that stage and the difficulties in implementing the proposed concept. The prototype needs to eventually be at a sufficient level to test it in the chosen context. It is important to consider the aim and scope of the prototype, and to determine technology and platform for the prototype. 
+
 **Test**
-The testing phase is there to get valuable feedback on any changes that can be done to the idea. The most suitable format of the testing session needs to be decided on after finalising the concept for the prototype. The tests should consider what the team want to learn from the participants when testing and what methods that are going to be used needs thoughtful reasoning for why they are chosen. 
-**Evaluate**
-This is the stage after the prototype has been tested to analyse the collected data. This can include finding themes and outliers, picking up on design features that needs to be changed or gathering the data together. 
+The testing phase enables us to get valuable feedback and critique on our design. The format and testing protocols will be decided upon finalising the concept for the prototype. The tests should consider what the team wants to learn from the participants when testing and what methods that are going to be used needs thoughtful reasoning for why they are chosen. 
+
+**Evaluate and Analyse**
+Evaluation and analysis of feedback and critique received from the testing session will take place. This can include finding themes and outliers, identifying design issues that can be reviewed. 
+
 **Refine**
-Separate from just looking at the data and finding themes comes the part where the team applies the feedback to the concept. This can include changing minor design features, changing a workflow or even revisiting the concept itself, based on the feedback from the testing session. This is the end of the iteration and depending on time, need and resources the iteration can be done all over again as many times as necessary or possible. 
+Apart from just looking at the data and finding themes the team must consider the feedback in relation to the concept and how that affects it. This can include changing minor design features, changing a workflow or even revisiting the concept itself. This marks the end of one iterative cycle and depending on time, need and resources the cycle can be done all over again as many times as necessary or possible. 
 
 ### Finalise
 The finalising stage is meant as a buffer to make sure that all the documentation and necessary items are where they are supposed to be. This could also be used in case prototyping and testing takes a lot longer than anticipated, or if we want to include more than two testing sessions. It is difficult to determine at this stage exactly how it is going to be, and a finalising stage is good for this purpose. 
 
-### General
-Though these are the main phases of this course, the team will make sure that everything done is documented and uploaded to gitHub or similar relevant platform. Trello.com will be used as a way of tracking process and padlet.com will be used to ideate and work together themes and outliers from the research. The team will use Zotero to make sure citation is done correctly. 
+Though these are the main phases of this course, the team will make sure that everything done is documented and uploaded to gitHub or similar relevant platform as we go. We will use different platforms to keep organised: 
+* Trello.com will be used as a way of tracking process and padlet.com will be used to ideate and find themes and outliers from the research. 
+* Zotero will be used to make sure citation is done correctly
+* GitHub to share documentation and collaborate on code
+ 
 
 
 ## Team
