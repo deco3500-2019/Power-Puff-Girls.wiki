@@ -58,6 +58,29 @@ Here quotes from the interviews are followed by insights and/or possible solutio
      
 *“Not at all. I throw them away because they got bad and I forgot them, I would not give it away to anyone else. It does happen in my house however that someone says that they have something extra that we can use”*  - *From Interview 1 Appendix 2*
 
+> ***“Do you think if there is a way that can help you to remember what you had in the fridge so that you won’t forget?”***
+     
+*“I think maybe, I would need to organize my fridge well and store them by category. Also maybe I should buy less junk food, and I felt back then we waste less food because there was less processed food. So we usually just have regular meals.”*  - *From Interview 4 Appendix 2*
+
+**Insight 4**: Buying too much junk food distracts from food in the fridge and causes waste
+
+> ***“Is it cooked too much? “***
+
+*“Not really because everyone has different appetize on a different day, and it was hard to know and control what they would like to have for the day I cooked. It’s hard to satisfy everyone. And you can’t control and have the same amount of food in every meal because it changes from day to day. Sometimes if you cook too little, then it’s not enough for everyone so I would rather cook lots just in case.“* - *From Interview 4 Appendix 2*
+
+**Insight 5**: Users find it hard to control the right amount of food during preparation and often have leftover food
+
+**Possible Solution**: Recommend easy, quick recipes with adjustable quantities and encourage consumption of leftovers
+
+> ***“Do you give it to someone?“***
+
+*“No, I didn’t give it so someone unless someone is asking for it, and If I have it, I will give it out. I know there is a charity that you can donate food. If it's around my neighborhood area, or people can come to collect it at my doorsteps I will donate it.“* - *From Interview 4 Appendix 2*
+
+**Insight 6**: Users do not know where to share or donate food
+
+**Possible Solution**:  Provide them with a food share forum (metaphor: community pin-up board)
+
+In the following section we look at existing websites and applications that might help us set parameters for our own project.
 
 ### Background and Critique on Existing Solutions (Appendix 4)
 
@@ -153,3 +176,8 @@ Though these are the main phases of this course, the team will make sure that ev
 ## References
 
 ## Appendix
+
+1. Domain Insights: https://padletuq.padlet.org/p_sureshiyer/ce7rel1u7e7r
+2. Interview Notes: https://docs.google.com/document/d/1t_WdHzzFD7FwsOoOyp8dlEASK8e703Ygjpgx8z-6JnU/edit?usp=sharing
+3. Interview Insights: https://padletuq.padlet.org/p_sureshiyer/nzbm5w6snmrg
+4. Existing mobile apps and websites: https://docs.google.com/document/d/1t7Ry1lGUkjl50gvKc7mWr5w3_lNLtt4I50QmxDs6OtE/edit
