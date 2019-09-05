@@ -5,6 +5,17 @@ Welcome to the Power-Puff-Girls wiki!
 ## Introduction
 
 ## Domain / Problem Space
+### Background on Food Waste
+Food waste is defined as any food that is lost in the four stages of the food supply chain (Bellemare, Çakir, Peterson, Novak, & Rudi, 2017). According to Bellemare et al. these stages are:
+1. Grower
+2. Processors
+3. Retailers and
+4. Consumers
+
+It occurs daily and can be considered a global event but it occurs at different stages of the food supply chain depending on the location that is considered. 
+
+The scale on which food waste occurs is hard to quantify as it can be expressed in relation to documented instances of food waste (which are available in the form of limited datasets) or in terms of global malnutrition (Parfitt, Barthel, & Macnaughton, 2010). According to the United Nations (Gustavsson, Cederberg, & Sonesson, 2011) food waste in low-income nations occurs at the first two stages of the food supply chain whereas it occurs in the last two stages in medium- and high-income nations; this means that food that can be consumed is thrown away. 
+This proposal considers food waste on the consumer level, specifically targeting food that gets wasted without being consumed. Before discussing food waste at this stage, it is necessary to examine the effects of food waste and why it is a problem. As of 2011, an estimated 1.3 billion tonnes of food fit for consumption is wasted globally (Gustavsson et al., 2011). This impact can be expressed in terms of carbon footprint. Carbon footprint can be defined as the measure of emissions of greenhouse gases of individual entities that contribute to global warming (Ecrin & Hoekstra, 2012). 
 
 ## Design Opportunity / Concept
 
