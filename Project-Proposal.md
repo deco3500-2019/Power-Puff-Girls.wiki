@@ -39,6 +39,13 @@ Moreover, a social persuasive system could provoke reflection and shift in behav
 Therefore, in our project we will take all aspects of technology, social influence and human persuasion into consideration to achieve our goal. In the following section, we detail key insights from our initial inquiry interviews.
 
 ### Initial Inquiry - Interviews and Probe
+An inquiry was made to examine why food waste occurs in households using interviews and a probe. The insights gained from this exercise are listed below and categorised themes are detailed in Appendix 3. These key insights and themes drawn from our interviews are those that we consider relevant to the literature we have reviewed. This helps inform our user group along with key features of our concept such as incentives for users to change their waste management habits and even inform possible solutions.
+
+Here quotes from the interviews are followed by insights and/or possible solutions:
+> ***“Do you keep track of the things you throw away?”***
+     
+*“Not at all. I throw them away because they got bad and I forgot them, I would not give it away to anyone else. It does happen in my house however that someone says that they have something extra that we can use”*  - *From Interview 1 Appendix 2*
+
 
 ### Background and Critique on Existing Solutions (Appendix 4)
 
