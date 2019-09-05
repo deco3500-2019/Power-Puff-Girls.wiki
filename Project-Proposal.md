@@ -201,6 +201,30 @@ Though these are the main phases of this course, the team will make sure that ev
 
 ## References
 
+Aydin, A., Micallef, A., Lovelace, S., Li, X., Cheung, V., & Girouard, A. (2017). Save the Kiwi: Encouraging Better Food Management Through Behaviour Change and Persuasive Design Theories in a Mobile App. Proceedings of the 2017 CHI Conference Extended Abstracts on Human Factors in Computing Systems, 2366–2372. https://doi.org/10.1145/3027063.3053192
+
+Bauer, J. S., Blankenship, L. A., Gingras, L. M., & Goetz, M. A. (2009). WantKnot: Connecting Organizations to Improve Their Waste Management Practices. CHI ’09 Extended Abstracts on Human Factors in Computing Systems, 2841–2846. https://doi.org/10.1145/1520340.1520412
+
+Bellemare, M. F., Çakir, M., Peterson, H. H., Novak, L., & Rudi, J. (2017). On the Measurement of Food Waste. American Journal of Agricultural Economics, 99(5), 1148–1158. https://doi.org/10.1093/ajae/aax034
+
+Ecrin, A. E., & Hoekstra, A. Y. (2012). Carbon and Water Footprints: Concepts, Methodologies and Policy Responses | United Nations Educational, Scientific and Cultural Organization. Retrieved from http://www.unesco.org/new/en/natural-sciences/environment/water/wwap/publications/side-publications/carbon-and-water-footprints-concepts-methodologies-and-policy-responses/
+
+FAO. (2015). Food Wastage Footprint & Climate Change. Retrieved 2 September 2019, from https://www.fcrn.org.uk/research-library/un-fao-food-wastage-footprint-climate-change
+
+Fogg, B. (2009). A Behavior Model for Persuasive Design. Proceedings of the 4th International Conference on Persuasive Technology, 40:1–40:7. https://doi.org/10.1145/1541948.1541999
+
+Graves, T. (2013). Checking the SCORE. Retrieved 3 September 2019, from Tetradian Weblog website: http://weblog.tetradian.com/2013/06/29/checking-the-score/
+
+Gustavsson, J., Cederberg, C., & Sonesson, U. (2011). Global food losses and food waste: Extent, causes and prevention ; study conducted for the International Congress Save Food! at Interpack 2011, [16 - 17 May], Düsseldorf, Germany. Rome: Food and Agriculture Organization of the United Nations.
+
+Nkwo, M. (2019). Mobile Persuasive Technology: Promoting Positive Waste Management Behaviors in Developing African Nations. Extended Abstracts of the 2019 CHI Conference on Human Factors in Computing Systems, DC14:1–DC14:5. https://doi.org/10.1145/3290607.3299071
+
+Parfitt, J., Barthel, M., & Macnaughton, S. (2010). Food waste within food supply chains: Quantification and potential for change to 2050. Philosophical Transactions: Biological Sciences, 365(1554), 3065–3081. Retrieved from JSTOR.
+
+Quested, T. E., Parry, A. D., Easteal, S., & Swannell, R. (2011). Food and drink waste from households in the UK. Nutrition Bulletin, 36(4), 460–467. https://doi.org/10.1111/j.1467-3010.2011.01924.x
+
+Thieme, A., Comber, R., Miebach, J., Weeden, J., Kraemer, N., Lawson, S., & Olivier, P. (2012). ‘We’Ve Bin Watching You’: Designing for Reflection and Social Persuasion to Promote Sustainable Lifestyles. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 2337–2346. https://doi.org/10.1145/2207676.2208394
+
 ## Appendix
 
 1. Domain Insights: https://padletuq.padlet.org/p_sureshiyer/ce7rel1u7e7r
