@@ -58,6 +58,29 @@ Here quotes from the interviews are followed by insights and/or possible solutio
      
 *“Not at all. I throw them away because they got bad and I forgot them, I would not give it away to anyone else. It does happen in my house however that someone says that they have something extra that we can use”*  - *From Interview 1 Appendix 2*
 
+**Insight 1**: Things in the fridge go bad
+
+**Possible Solution**: Give users access to storage tips so they may appropriately store food such that it lasts as long as it can.
+
+> ***From field notes of a Probe:***
+     
+*Food that has been thrown away:
+Bread 1 big package:  5/12/2018, Purchased to try and did not like it.
+Bread 4: 27/05/2019 Some were given by flatmates (thrown away while talking)
+Salmon, Crab stick: Had no expiration date on the package, received from ex-flatmates and thrown away.* - *From Probe in Interview 3  Appendix 2*
+
+**Insight 2**: It is difficult to track the expiration date of the food
+
+**Possible Solution**: Provide expiration tracking to the user (maybe so it is automatically added by scanning the receipt)
+
+> ***“Do you keep track of the things you throw away?”***
+     
+*“Fresh veggies (lettuces) and mostly perishable food. Sometimes meats that I marinated and forgot I had in the fridge. “* - *From Interview 4 Appendix 2*
+
+**Insight 3**: Users often forget what is in the fridge
+
+**Possible Solution**: Allow users to track what’s in their fridge
+
 > ***“Do you think if there is a way that can help you to remember what you had in the fridge so that you won’t forget?”***
      
 *“I think maybe, I would need to organize my fridge well and store them by category. Also maybe I should buy less junk food, and I felt back then we waste less food because there was less processed food. So we usually just have regular meals.”*  - *From Interview 4 Appendix 2*
@@ -211,6 +234,8 @@ Bauer, J. S., Blankenship, L. A., Gingras, L. M., & Goetz, M. A. (2009). WantKno
 
 Bellemare, M. F., Çakir, M., Peterson, H. H., Novak, L., & Rudi, J. (2017). On the Measurement of Food Waste. American Journal of Agricultural Economics, 99(5), 1148–1158. https://doi.org/10.1093/ajae/aax034
 
+Dourish, P. (2006). Re-space-ing place: ‘place’ and ‘space’ ten years on. 299. https://doi.org/10.1145/1180875.1180921
+
 Ecrin, A. E., & Hoekstra, A. Y. (2012). Carbon and Water Footprints: Concepts, Methodologies and Policy Responses | United Nations Educational, Scientific and Cultural Organization. Retrieved from http://www.unesco.org/new/en/natural-sciences/environment/water/wwap/publications/side-publications/carbon-and-water-footprints-concepts-methodologies-and-policy-responses/
 
 FAO. (2015). Food Wastage Footprint & Climate Change. Retrieved 2 September 2019, from https://www.fcrn.org.uk/research-library/un-fao-food-wastage-footprint-climate-change
@@ -222,6 +247,8 @@ Graves, T. (2013). Checking the SCORE. Retrieved 3 September 2019, from Tetradia
 Gustavsson, J., Cederberg, C., & Sonesson, U. (2011). Global food losses and food waste: Extent, causes and prevention ; study conducted for the International Congress Save Food! at Interpack 2011, [16 - 17 May], Düsseldorf, Germany. Rome: Food and Agriculture Organization of the United Nations.
 
 Nkwo, M. (2019). Mobile Persuasive Technology: Promoting Positive Waste Management Behaviors in Developing African Nations. Extended Abstracts of the 2019 CHI Conference on Human Factors in Computing Systems, DC14:1–DC14:5. https://doi.org/10.1145/3290607.3299071
+
+Palaghias, N., Hoseinitabatabaei, S. A., Nati, M., Gluhak, A., & Moessner, K. (2016). A Survey on Mobile Social Signal Processing. ACM Comput. Surv., 48(4), 57:1–57:52. https://doi.org/10.1145/2893487
 
 Parfitt, J., Barthel, M., & Macnaughton, S. (2010). Food waste within food supply chains: Quantification and potential for change to 2050. Philosophical Transactions: Biological Sciences, 365(1554), 3065–3081. Retrieved from JSTOR.
 
