@@ -18,7 +18,7 @@ The scale on which food waste occurs is hard to quantify as it can be expressed 
 This proposal considers food waste on the consumer level, specifically targeting food that gets wasted without being consumed. Before discussing food waste at this stage, it is necessary to examine the effects of food waste and why it is a problem. As of 2011, an estimated 1.3 billion tonnes of food fit for consumption is wasted globally (Gustavsson et al., 2011). This impact can be expressed in terms of carbon footprint. Carbon footprint can be defined as the measure of emissions of greenhouse gases of individual entities that contribute to global warming (Ecrin & Hoekstra, 2012). 
 
 ![Figure 1 ‘Conceptual framework’ to understand prevention of food waste in the home.(Quested et al., 2011)](https://imgur.com/Abz0erD.png)
-** Figure 1 ‘Conceptual framework’ to understand prevention of food waste in the home.(Quested et al., 2011)
+*Figure 1 ‘Conceptual framework’ to understand prevention of food waste in the home.(Quested et al., 2011)*
 
 According to the same study(Quested et al., 2011), in the UK - a high-income nation - single person households waste more food than the national average. We are targeting food waste that can be avoided in individuals. 
 
