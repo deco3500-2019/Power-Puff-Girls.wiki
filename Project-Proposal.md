@@ -17,6 +17,18 @@ It occurs daily and can be considered a global event but it occurs at different 
 The scale on which food waste occurs is hard to quantify as it can be expressed in relation to documented instances of food waste (which are available in the form of limited datasets) or in terms of global malnutrition (Parfitt, Barthel, & Macnaughton, 2010). According to the United Nations (Gustavsson, Cederberg, & Sonesson, 2011) food waste in low-income nations occurs at the first two stages of the food supply chain whereas it occurs in the last two stages in medium- and high-income nations; this means that food that can be consumed is thrown away. 
 This proposal considers food waste on the consumer level, specifically targeting food that gets wasted without being consumed. Before discussing food waste at this stage, it is necessary to examine the effects of food waste and why it is a problem. As of 2011, an estimated 1.3 billion tonnes of food fit for consumption is wasted globally (Gustavsson et al., 2011). This impact can be expressed in terms of carbon footprint. Carbon footprint can be defined as the measure of emissions of greenhouse gases of individual entities that contribute to global warming (Ecrin & Hoekstra, 2012). 
 
+Carbon footprint can be calculated at different scales: an individual’s carbon footprint to that of a country and even globally. According to the United Nations (FAO, 2015) the total carbon footprint of food waste, if it were a nation, would rank third behind China and the United States at 4.4GtCO2 - this is an expression of carbon emissions in tonnes. 
+
+Returning to the intentions of this proposal, consumer level food waste or “post-consumer” food waste occurs between acquisition of food to when it is discarded (Parfitt et al., 2010). This waste can be classified into that which can be avoided, possibly avoided and that which cannot. Food waste:
+That cannot be avoided includes waste created during the cooking process (skin, shells, bones)(Quested, Parry, Easteal, & Swannell, 2011). 
+That can possibly be avoided include waste incurred in accommodating personal preferences (eg. some people eat the skin of fruits and vegetables while others do not)
+Avoidable food waste includes food that was edible but thrown away
+As examined in a study: “The generation of food waste is not a behaviour in itself, but results from the interaction of multiple behaviours relating to planning, shopping, storage, preparation and consumption of food.”(Quested et al., 2011)
+
+In order to assess the food waste that occurs in the third and fourth stages of the food supply chain, we looked at food waste in households. The following conceptual framework by Quested et al. gives us a good overview of the same.
+  
+
+
 ![Figure 1 ‘Conceptual framework’ to understand prevention of food waste in the home.(Quested et al., 2011)](https://imgur.com/Abz0erD.png)
 *Figure 1 ‘Conceptual framework’ to understand prevention of food waste in the home.(Quested et al., 2011)*
 
