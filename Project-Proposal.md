@@ -28,6 +28,14 @@ According to the same study(Quested et al., 2011), in the UK - a high-income nat
 
 ### Background and Critique on Existing Solutions (Appendix 4)
 
+There is a range of different food waste apps we have seen on the market. We have found some of the apps that were targeted to an individual household and promoting how to manage and organize food to prevent food waste. Most of them focus on organizing the fridge, keeping track of their current inventory, getting notified before the expiry date, a shopping list, and sharing/donating food. They were somewhat similar to one another; however, it only seems like helping the user to manage and avoid buying more food than they need. The apps only help the user track what they buy or have already, there is functionality that helps manage food that has expired or is going to expire. It is good to provide information on how food would be handled prior to going bad i.e. when the user is notified. Alternatively, how to store food appropriately to last longer would go a long way in helping users with this. However, the lack of information on handling ingredients was limited as well.
+
+While inspecting existing apps, we looked closely at two applications: *CozZo*, Food Inventory Management, and *Glean*. *CozZo* is an application that has most of the functions that might be expected; for example, shopping list, search, scan, pick and notification of keep or toss. However, it did not enable social interaction and communication between users. *Glean* mainly focuses on sharing on the platform where people can post items that they would like to give out, or people can request items that they need. It has more social interaction between people but it was missing the functions *CozZo* offered.
+ 
+Moreover, we found some additional information on *OZharvest* and *Foodwise* websites that introduce not only a basic understanding of the food waste but also break down food into categories along with information on what to look for and buy, how to store and cook them. They give complete overviews of what the user can do when they go shopping. It teaches users how to store their food, receipts of how to cook in document and video format. However, all this useful information was on digital files, the user has to download them one by one based on their preferences. Users who have limited resources, but want to make changes in their habits in relation to food waste, would have a hard time finding this information by themselves.
+
+In this exploration we came across some useful features that are similar to our design concept and some we would take into consideration in our future design. The similarities in each of individual apps were interesting, yet we assessed that they were not individually sufficient to address all the issues we identified in our research.
+
 ## Design Opportunity / Concept
 
 ## Plan of Work
