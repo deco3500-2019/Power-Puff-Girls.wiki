@@ -1,7 +1,3 @@
-Welcome to the Power-Puff-Girls wiki!
-
-
----
 ## Introduction
 This proposal documents considerations and research conducted toward the fleshing out of a Social and Mobile project. For this project our team chose the domain food waste and explored solutions on how to effect change in identified problem spaces. This domain was selected as team members conducted initial research in this space out of personal interest. The team identified insights and themes, by examining peer reviewed articles and by conducting individual interviews, to ideate for solutions to existing problems that were discovered. We soon realised that the solution should address not only one problem space or theme but that several would be needed. Throughout the semester the team will refine the concept and develop prototypes until we have a final “proof-of-concept” prototype that attempts to address user expectations. By the end of the semester, we hope to have learnt more on all aspects of social and mobile computing and gained knowledge on methods to develop different prototypes. 
 ## Domain / Problem Space
