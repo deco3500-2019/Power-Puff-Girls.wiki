@@ -1,4 +1,3 @@
-# Initial Inquiry
 This was an informal, semi-structured interview with a protocol as stated below.
 
 ## Aim: 
