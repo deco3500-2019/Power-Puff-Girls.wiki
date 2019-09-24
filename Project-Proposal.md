@@ -309,6 +309,4 @@ Thieme, A., Comber, R., Miebach, J., Weeden, J., Kraemer, N., Lawson, S., & Oliv
 ## Appendix
 
 1. Domain Insights: https://padletuq.padlet.org/p_sureshiyer/ce7rel1u7e7r
-2. Interview Notes: https://docs.google.com/document/d/1t_WdHzzFD7FwsOoOyp8dlEASK8e703Ygjpgx8z-6JnU/edit?usp=sharing
-3. Interview Insights: https://padletuq.padlet.org/p_sureshiyer/nzbm5w6snmrg
-4. Existing mobile apps and websites: https://docs.google.com/document/d/1t7Ry1lGUkjl50gvKc7mWr5w3_lNLtt4I50QmxDs6OtE/edit
+2. Existing mobile apps and websites: https://docs.google.com/document/d/1t7Ry1lGUkjl50gvKc7mWr5w3_lNLtt4I50QmxDs6OtE/edit
