@@ -57,3 +57,5 @@ __For the developers__: Observe the user using the prototype. Make notes of thin
 
 
 # Results
+
+We recruited 6 users to participate in our user tests. The insights from the testing session are summarised below accompanied by specific quotes from users. 
