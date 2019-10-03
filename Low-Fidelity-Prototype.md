@@ -1,5 +1,9 @@
 # Creating the Prototype
 
+//Note to Kasey and Kuan, the following paragraph can be the last paragraph of the "creating the prototype" section. Please erase this note once you see it. 
+
+For the Evaluation protocol we needed to prepare our users by first encouraging them to think about their food waste related habits. We then introduced them to our concept, conducted a testing session. This testing session was followed by an interview to gain a better understanding of their experience.
+
 # Evaluation Protocol
 
 __For the developer__: Get consent forms signed before you begin. 
