@@ -81,10 +81,23 @@ The sharing food function received mixed reviews. Most of the feedback indicated
 
 __Reward System__
 
+> What would motivate you to use this application regularly?
+> What about a reward system?
+
+_"In itself reducing food would be the main goal but if there was some sort of way of motivating that it would probably be handy, not necessarily be a reward itself, but just a tracker would be enough I’d say. Beating myself. Maybe every week like a notification summarising the week. That would be fine for me. I’d use the app with the intention of reducing food waste, I wouldn't need any other gamification aspect of it I think."_
+
+_"[The app] might encourage [trying] new recipes. [If it] Scans through barcode and gives you calories as well [that would be motivating]"_
+
+_"They can be connected on all my devices, switch quickly between laptop, iPad and phone. Some people I know who are famous for being healthy if they recommend an app and demonstrate how to use it. That motivates me more after seeing someone use it. If I am able to share my food with my housemate and everyone else is using it, I will use."_
+
+_"Potentially. Or just the good feeling of giving away food. Like this isn’t an app I would use every day, but if it told me when a thing was expired that would be very useful."_
+
+As seen in these quotes, some users were happy to know that they were reducing their food waste and that was enough motivation. Others wanted things like calorific content and new recipe recommendations. One user was happy with a weekly summary from the app.
+
+__Recipes__
+
 > 
 
 _""_
 
-_""_
-
-
+Users brought our attention issues we were able to address and some that we were not able to. For example, the issue with colloquial names of ingredients would be tackled by machine learning and technology we are not planning to implement in our current work plan. 
