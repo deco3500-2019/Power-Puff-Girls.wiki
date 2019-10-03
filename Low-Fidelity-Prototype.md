@@ -94,10 +94,29 @@ _"Potentially. Or just the good feeling of giving away food. Like this isn’t a
 
 As seen in these quotes, some users were happy to know that they were reducing their food waste and that was enough motivation. Others wanted things like calorific content and new recipe recommendations. One user was happy with a weekly summary from the app.
 
+__Inventory and Grocery Lists__
+
+_"Inventory screen or the idea of it is cool, that you have a list of everything you have and it tells you how much. Grocery list as well, quite simple."_
+
+_"I think the [feature] I would use the most is the inventory just to make sure nothing goes bad."_
+
+_"I like that the expiry date is there and that you can choose fridge/freezer and separate the ingredients that way."_
+
+_"It's clear that it keeps track of inventory of the things that I have at home. And then it shows me the expiry date."_
+
+Across the board, users responded well to the inventory function. They were also able to identify that this was a key feature of the app as compared to the share function that confused a few users (with them assuming they were sharing recipes and/or pictures of their dishes)
+
 __Recipes__
 
-> 
+_"The recipies function, if you can access online recipes, that you can search say pinterest as well, and then save that to the saved recipes. That would be useful for me because inspiration would be a good way to deal with. Access a world of recipes with this app would add a whole lot to the application."_
 
-_""_
+_"If it could suggest many recipes for the same set of ingredients."_
 
-Users brought our attention issues we were able to address and some that we were not able to. For example, the issue with colloquial names of ingredients would be tackled by machine learning and technology we are not planning to implement in our current work plan. 
+_" I can find recipes so that I can make use of that stuff. And I can add things that I need
+to buy based on what I need."_
+
+_"[The app is] sufficient in finding recipes based on the food combination I select and a better way for the active function for me would be that it finds recipes on its own that can be made by the current ingredients I already have in my stock that I don't have to choose specific ingredients by myself ."_
+
+Users brought our attention issues we were able to address and some that we were not able to. For example, the issue with colloquial names of ingredients would be tackled by machine learning and technology we are not planning to implement in our current work plan. Many, if not all, users indicated that the recipe and inventory functions were the most motivating features of the app and that these features would help them in tempering their food waste.
+
+We received more feedback on the design of the app but since this session was mainly to test the concept, we decided to focus on their feedback on the features. The remaining insights are recorded in the padlet linked above. The design was revisited based on user input and with every member of the team participating.
