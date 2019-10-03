@@ -1,6 +1,10 @@
 # Creating the Prototype
 
-//Note to Kasey and Kuan, the following paragraph can be the last paragraph of the "creating the prototype" section. Please erase this note once you see it. 
+## Function
+
+## Design
+
+`Note to Kasey and Kuan: Be sure to talk about the specific functions I have mentioned in the evaluation sections in detail (with respect to their purpose and such). The following paragraph can be the last paragraph of the "creating the prototype" section. Please erase these comments once you see them. Be sure to link to our Figma prototype above the paragraph as well.`
 
 For the Evaluation protocol we needed to prepare our users by first encouraging them to think about their food waste related habits. We then introduced them to our concept, conducted a testing session. This testing session was followed by an interview to gain a better understanding of their experience.
 
@@ -59,3 +63,28 @@ __For the developers__: Observe the user using the prototype. Make notes of thin
 # Results
 
 We recruited 6 users to participate in our user tests. The insights from the testing session are summarised below accompanied by specific quotes from users. 
+
+__Sharing Food using the app__
+
+>How about the sharing function, how do you feel about this? 
+
+_"Sort of like a marketplace? Hm. I guess it depends on how its implemented, like if you see in the app that someone has left a cucumber somewhere, I might be a bit sceptical about just picking that up. But I guess that's also just getting used to it, its at most the transformative aspect of the app. If you’re doing really well with the app you wouldn't have any leftovers to share. "_
+
+_"The idea of sharing is actually really great. As a student it's easier to share with someone. I think its great to reduce waste with the sharing option."_
+
+_"Think it would make more sense if I could make a group with the people who live with me to share ingredients 
+Because it’s a lot of effort to go and find someone to give food to. Sharing doesn’t make sense, you share it and someone wants it, how do you manage that. Donation makes more sense. It’s fridge food, it will go bad. Sharing recipes makes sense."_
+
+_" I would be happy to give my ingredient away knowing that it's usable, but not if it’s one day the expiry date and I didn’t really know if it still was usable. I would feel bad giving away something like that. I would be comfortable with giving away if all the info was out there, so through this app, I would to it, but not in real life."_
+
+The sharing food function received mixed reviews. Most of the feedback indicated that users were apprehensive about giving away food that was about to go bad and even the logistics in organising the sharing in person. This feature will need to be reviewed.
+
+__Reward System__
+
+> 
+
+_""_
+
+_""_
+
+
