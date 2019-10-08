@@ -4,5 +4,7 @@ This wiki has the following files:
 - Project Proposal
 - Initial Inquiry
 - Low Fidelity Prototype Documentation
-
+- Insights and Design Review from Prototype 1
+- Medium Fidelity Prototype Documentation 
+- High Fidelity Prototype Documentation 
 ---
