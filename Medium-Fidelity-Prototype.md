@@ -1,7 +1,7 @@
 
-# Design
+# Design (Marie)
 
-# Function
+# Functionality
 
 # Protocol
 
