@@ -24,12 +24,13 @@ To begin our process we reviewed existing applications in this domain. From this
 After we outlined our concept we proceeded to test the concept using a low fidelity prototype. This testing session was to understand user expectations and look at how usable our application was and how to locate our features on the interface in order to ensure clarity. We also wished to understand whether the concept was understood clearly by users from simply using the app. More detail on the prototype, testing session and evaluation can be found at:
 (Link:https://github.com/deco3500-2019/Power-Puff-Girls/wiki/Low-Fidelity-Prototype)
 
-![Low Fidelity Prototype](https://imgur.com/QlwGSdq.png)
+https://imgur.com/PiZ21NZ.png
+![Low Fidelity Prototype](https://imgur.com/PiZ21NZ.png)
 
 Following the Low Fidelity Prototype, the team started creating a Medium Fidelity prototype and High Fidelity Prototype simultaneously. The medium fidelity prototype was created to address the insights from the first testing session and further define the aesthetics and features of the app. This prototype was tested as a natural successor of our first prototype. We explicitly evaluated the aesthetics of this prototype as well as how well our concept was communicated to the user and whether it served a purpose to them. More detail on the prototype, testing session and evaluation can be found at:
 (Link:https://github.com/deco3500-2019/Power-Puff-Girls/wiki/Medium-Fidelity-Prototype)
 
-![Medium Fidelity Prototype](https://imgur.com/PiZ21NZ.png)
+![Medium Fidelity Prototype](https://imgur.com/QlwGSdq.png)
 
 High Fidelity Prototype
 
