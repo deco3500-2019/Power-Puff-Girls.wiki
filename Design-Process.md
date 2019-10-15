@@ -29,7 +29,11 @@ INSERT SCREENSHOT HERE
 Following the Low Fidelity Prototype, the team started creating a Medium Fidelity prototype and High Fidelity Prototype simultaneously. The medium fidelity prototype was created to address the insights from the first testing session and further define the aesthetics and features of the app. This prototype was tested as a natural successor of our first prototype. We explicitly evaluated the aesthetics of this prototype as well as how well our concept was communicated to the user and whether it served a purpose to them. More detail on the prototype, testing session and evaluation can be found at:
 (Link:https://github.com/deco3500-2019/Power-Puff-Girls/wiki/Medium-Fidelity-Prototype)
 
+INSERT SCREENSHOT HERE
 
+High Fidelity Prototype
+
+INSERT SCREENSHOT HERE
 
 # Roles of Team Members
 
