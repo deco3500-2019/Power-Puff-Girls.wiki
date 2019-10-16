@@ -10,16 +10,16 @@ Since our ultimate goal of the concept is to reduce individual food waste by com
 1. Inventory and grocery lists  
 This feature provides users to track their inventory simultaneously while they are making their grocery list before they go shopping. With this feature, it helps the user to avoid buying the same item again. 
 
-2. Sharing food using the app 
+2. Sharing food using the app  
 Provide the user with a food share forum is another feature we are proposing for the user.  Letting the users post on the neighbourhood sharing forum inside the app for the item they would not be able to consume by time. So that their neighbours could claim that item for free and pick up at the agreed location. Similarly, users could also request items from their neighbours.
 
-3. Reward/incentive system
+3. Reward/incentive system  
 In order to help the users to form a habit and simulate them keep using the system,  the personal page has been created as an account to record all actions and data. We adopt the money loss metric feature here as the reward/incentive system in the prototype. Given the consideration of price for each item might be difficult for the count, we decided to use the amount of used up and disposed of items every month. 
 
-4. Preservation tips
+4. Preservation tips  
 The preservation tips feature aims to provide handy food storage and fridge manage advice solutions for the user. This function has been included in the Inventory list page. If the users want to check storage tips for a certain item, they can click on the detail disclosure button for further information.
 
-5. Recipe suggestion 
+5. Recipe suggestion   
 The recipe feature provides suggestions for food based on the ingredients user currently have in their inventory. This feature is aiming to help the user to reduce or use the food they had without wasting any items from the inventory. The recipes provide suggestions from the item they selected. The user can save any recipes they like for future references and it could be found on the profile page.
 
 ## Design
