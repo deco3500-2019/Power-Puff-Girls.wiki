@@ -32,6 +32,21 @@ These were the features and elements that we thought during our design progress:
      
 We started breaking down the categories with the food storage area in our house with Fridge, Freezer, and Dry Pantry. We used this to help the user to track down all the items they have in section. It would be much easier to help them to identify what food they had and when they need to find it. Since there would be lots of information on the screen, we used a card-based metaphor to present multiple information. It easy for the user’s eyes to scan things faster when the relative information group together. The user could slide left or right to make two simple operations on the item. When the user slide to the right side, the “Used up” option colour coded by green will appear, then the user could tap it to record that item as being used up already. Similar, if the user slide to the left-hand side, the orange “Share” option will appear, then the user could choose to share the item on the next page. For the grocery list, we thought about how to help users easily identify items on the screen. Based on our initial user research, the checklist is a common tool users use planning and shopping for groceries. With that idea, we use the metaphor of the checklist for selecting the items. So that user can simply click on the checkboxes to record daily shopping routine. As showing reminders/notifications about food that is going to expire, we use red to show food that is almost expired, and orange to show food that is about to expire. On the profile page, the users would be able to check the visualised data statistics of the proportion of used up items vs discarded items. This could be an opportunity for the user to reflect on the previous behaviour.
 
+Based on these design considerations demonstrated above, the Low Fidelity Prototype has been made by using digital prototype tool.
+![Low Fidelity Prototype](https://imgur.com/PiZ21NZ.png)
+*Figure3 Overview of Low Fidelity Prototype*
+   
+__Link to the Low Fidelity Prototype:__ https://www.figma.com/file/A51Ub4H54SpoeDZtGCbbAl/FoodWaste_1.0?node-id=0%3A1
+  
+__Instructions:__
+Before use the prototype from your phone please follow the instruction below. 
+  1. Down a __Figma Mirror__ App from Google Play or Apple store. 
+  2. Create an account 
+  3. Turn on the Wifi on your phone and select a Frame or Component on the canvas. 
+
+Other the option:  
+You can test the prototype directly from the link and use the app from the website. 
+
 For the Evaluation protocol we needed to prepare our users by first encouraging them to think about their food waste related habits. We then introduced them to our concept, conducted a testing session. This testing session was followed by an interview to gain a better understanding of their experience.
 
 # Evaluation Protocol
