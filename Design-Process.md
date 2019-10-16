@@ -31,7 +31,9 @@ Following the Low Fidelity Prototype, the team started creating a Medium Fidelit
 
 ![Medium Fidelity Prototype](https://imgur.com/QlwGSdq.png)
 
-High Fidelity Prototype
+As a parallel to the process of creating the medium fidelity prototype, a high fidelity prototype was made to illustrate the concept in a working application. The main functionality was agreed upon before starting both the medium and the high fidelity prototype, and this was implemented in the high fidelity solution. The focus on this application was 
+- Inventory list with functionality to remove (use or throw) or add items, increase or decrease the quantity.
+- 
 
 INSERT SCREENSHOT HERE
 
