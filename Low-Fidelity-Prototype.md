@@ -1,10 +1,36 @@
 # Creating the Prototype
+After the concept and key features have been decided, we start to create a low fidelity prototype to test and ensure these are meeting the needs and expectation of our potential user group. Before putting our hands to create the prototype, we did further research in  existing food waste application which has similar function with our original idea. A prototype planning worksheet has been made to help us to identify the core features of our concept as well.
+
+![prototype plan worksheet](https://imgur.com/Rk8qr8Z.png)
+*Figure1 prototype plan worksheet*
 
 ## Function
+Since our ultimate goal of the concept is to reduce individual food waste by combining several features into one mobile application system. We priority each function by ranking them in order of numbers from 1 to 5 to show the significance.
+
+1. Inventory and grocery lists  
+This feature provides users to track their inventory simultaneously while they are making their grocery list before they go shopping. With this feature, it helps the user to avoid buying the same item again. 
+
+2. Sharing food using the app 
+Provide the user with a food share forum is another feature we are proposing for the user.  Letting the users post on the neighbourhood sharing forum inside the app for the item they would not be able to consume by time. So that their neighbours could claim that item for free and pick up at the agreed location. Similarly, users could also request items from their neighbours.
+
+3. Reward/incentive system
+In order to help the users to form a habit and simulate them keep using the system,  the personal page has been created as an account to record all actions and data. We adopt the money loss metric feature here as the reward/incentive system in the prototype. Given the consideration of price for each item might be difficult for the count, we decided to use the amount of used up and disposed of items every month. 
+
+4. Preservation tips
+The preservation tips feature aims to provide handy food storage and fridge manage advice solutions for the user. This function has been included in the Inventory list page. If the users want to check storage tips for a certain item, they can click on the detail disclosure button for further information.
+
+5. Recipe suggestion 
+The recipe feature provides suggestions for food based on the ingredients user currently have in their inventory. This feature is aiming to help the user to reduce or use the food they had without wasting any items from the inventory. The recipes provide suggestions from the item they selected. The user can save any recipes they like for future references and it could be found on the profile page.
 
 ## Design
+We started our design based on the research we studied with the applications from our design proposal research paper domain. From the evaluation of many different styles in the existing apps, we noted down functions and features that stood up and matched our concept. After brainstorming and playing with a few apps, we had some features that we would like to establish for our low-fidelity prototype. 
+![Sketches](https://imgur.com/YIghN7M.png)
 
-`Note to Kasey and Kuan: Be sure to talk about the specific functions I have mentioned in the evaluation sections in detail (with respect to their purpose and such). The following paragraph can be the last paragraph of the "creating the prototype" section. Please erase these comments once you see them. Be sure to link to our Figma prototype above the paragraph as well.`
+*Figure 2 Sketches during the design progress*
+
+These were the features and elements that we thought during our design progress:  
+     
+We started breaking down the categories with the food storage area in our house with Fridge, Freezer, and Dry Pantry. We used this to help the user to track down all the items they have in section. It would be much easier to help them to identify what food they had and when they need to find it. Since there would be lots of information on the screen, we used a card-based metaphor to present multiple information. It easy for the user’s eyes to scan things faster when the relative information group together. The user could slide left or right to make two simple operations on the item. When the user slide to the right side, the “Used up” option colour coded by green will appear, then the user could tap it to record that item as being used up already. Similar, if the user slide to the left-hand side, the orange “Share” option will appear, then the user could choose to share the item on the next page. For the grocery list, we thought about how to help users easily identify items on the screen. Based on our initial user research, the checklist is a common tool users use planning and shopping for groceries. With that idea, we use the metaphor of the checklist for selecting the items. So that user can simply click on the checkboxes to record daily shopping routine. As showing reminders/notifications about food that is going to expire, we use red to show food that is almost expired, and orange to show food that is about to expire. On the profile page, the users would be able to check the visualised data statistics of the proportion of used up items vs discarded items. This could be an opportunity for the user to reflect on the previous behaviour.
 
 For the Evaluation protocol we needed to prepare our users by first encouraging them to think about their food waste related habits. We then introduced them to our concept, conducted a testing session. This testing session was followed by an interview to gain a better understanding of their experience.
 
