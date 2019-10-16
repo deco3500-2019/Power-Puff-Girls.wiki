@@ -10,7 +10,7 @@ Since our ultimate goal of the concept is to reduce individual food waste by com
 1. __Inventory and grocery lists__  
 This feature provides users to track their inventory simultaneously while they are making their grocery list before they go shopping. With this feature, it helps the user to avoid buying the same item again. 
 
-2. __Sharing food)__   
+2. __Sharing food__   
 Provide the user with a food share forum is another feature we are proposing for the user.  Letting the users post on the neighbourhood sharing forum inside the app for the item they would not be able to consume by time. So that their neighbours could claim that item for free and pick up at the agreed location. Similarly, users could also request items from their neighbours.
 
 3. __Reward/incentive system__  
