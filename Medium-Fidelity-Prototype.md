@@ -3,6 +3,18 @@
 
 # Functionality(Qisi)
 ![Medium Fidelity Prototype](https://imgur.com/QlwGSdq.png)
+*Figure1 Overview of Medium Fidelity Prototype*
+
+__Link to the Low Fidelity Prototype:__ https://www.figma.com/file/sWjfFNoQyk4Zz4ic5hUMtD/FoodWaste_2.0?node-id=7%3A395  
+  
+__Instructions:__
+Before use the prototype from your phone please follow the instruction below. 
+  1. Down a __Figma Mirror__ App from Google Play or Apple store. 
+  2. Create an account 
+  3. Turn on the Wifi on your phone and select a Frame or Component on the canvas. 
+
+Other the option:  
+You can test the prototype directly from the link and use the app from the website. 
 
 # Protocol
 **For the developer:** Get consent forms signed before you begin.
