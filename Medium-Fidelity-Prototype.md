@@ -1,7 +1,7 @@
 
 # Design (Marie)
 
-# Functionality(Qisi)
+# Functionality(Kuan, Qisi)
 ![Medium Fidelity Prototype](https://imgur.com/QlwGSdq.png)
 *Figure1 Overview of Medium Fidelity Prototype*
 
