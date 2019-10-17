@@ -2,6 +2,7 @@
 # Design (Marie)
 
 # Functionality(Qisi)
+![Medium Fidelity Prototype](https://imgur.com/QlwGSdq.png)
 
 # Protocol
 **For the developer:** Get consent forms signed before you begin.
