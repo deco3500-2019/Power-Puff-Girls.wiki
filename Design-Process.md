@@ -32,8 +32,12 @@ Following the Low Fidelity Prototype, the team started creating a Medium Fidelit
 ![Medium Fidelity Prototype](https://imgur.com/QlwGSdq.png)
 
 As a parallel to the process of creating the medium fidelity prototype, a high fidelity prototype was made to illustrate the concept in a working application. The main functionality was agreed upon before starting both the medium and the high fidelity prototype, and this was implemented in the high fidelity solution. The focus on this application was 
-- Inventory list with functionality to remove (use or throw) or add items, increase or decrease the quantity.
-- 
+- Inventory list with functionality to remove (use or throw) or add items, increase or decrease the quantity
+- Tips page to read and leave comments about the items
+- Grocery list page when you can add items to the list and add the list to your inventory
+- Profile page with some minimal statistics
+- Login page to ensure content is shared amongst users
+The high fidelity prototype can be found at (Link:https://s4540545-ppg.uqcloud.net/), and more information about its development can be found at (Link:https://github.com/deco3500-2019/Power-Puff-Girls/wiki/High-Fidelity-Prototype)
 
 INSERT SCREENSHOT HERE
 
