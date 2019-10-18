@@ -2,6 +2,10 @@
 # Design (Marie)
 
 # Functionality(Kuan, Qisi)
+__Main Changes__
+![Group discussion process](https://imgur.com/RTHge9J.png)
+*Figure1 Group discussion process*
+
 ![Medium Fidelity Prototype](https://imgur.com/QlwGSdq.png)
 *Figure1 Overview of Medium Fidelity Prototype*
 
