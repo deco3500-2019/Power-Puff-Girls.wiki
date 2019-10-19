@@ -40,8 +40,8 @@ __Link to the Low Fidelity Prototype:__ https://www.figma.com/file/A51Ub4H54Spoe
   
 __Instructions:__
 Before use the prototype from your phone please follow the instruction below. 
-  1. Down a __Figma Mirror__ App from Google Play or Apple store. 
-  2. Create an account 
+  1. Download the __Figma Mirror__ App from Google Play or Apple store. 
+  2. Create an account. 
   3. Turn on the Wifi on your phone and select a Frame or Component on the canvas. 
 
 Other the option:  
