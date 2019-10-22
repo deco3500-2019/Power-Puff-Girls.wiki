@@ -8,7 +8,7 @@ This prototype was created alongside the Medium Fidelity Prototype
 
 # Testing Protocol
 
-## Aim: 
+## Aim
 To get feedback on our functioning high fidelity prototype 
 
 ## Tasks
