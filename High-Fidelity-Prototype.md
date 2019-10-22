@@ -2,7 +2,7 @@
 
 This prototype was created alongside the Medium Fidelity Prototype
 
-# Functionakity Tuva 
+# Functionality Tuva 
 
 # Purpose
 
