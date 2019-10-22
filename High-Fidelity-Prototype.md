@@ -2,7 +2,18 @@
 
 This prototype was created alongside the Medium Fidelity Prototype
 
-# Functionality Tuva 
+# Functionality Tuva  
+- Inventory
+  - Tips
+    - Comments from other users
+    - Rating system 
+    - Add comments
+    - User profile info
+  - Recipe (not implemented) 
+  - Quantity inrease/decrease
+  - 
+- Grocery list
+- Profile
 
 # Purpose
 
