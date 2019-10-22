@@ -5,3 +5,21 @@ This prototype was created alongside the Medium Fidelity Prototype
 # Function 
 
 # Purpose
+
+# Testing Protocol
+
+## Aim: 
+To get feedback on our functioning high fidelity prototype 
+
+## Task
+
+## Post Use Interview 
+1. Do you understand the purpose of our application?
+2. What do you think of the navigation?
+3. What do you think of the design? Do you have comments?
+4. Do you think using this application would help you reduce food waste? Why/Why not?
+5. Do you see yourself using it regularly? Why?/Why not?
+6. What else could motivate you to manage your food better?
+7. Any other comments?
+
+# Insights from Testing
