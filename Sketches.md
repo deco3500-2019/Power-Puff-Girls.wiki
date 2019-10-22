@@ -1,0 +1,1 @@
+We made sketches for our project throughout the creative and development process
