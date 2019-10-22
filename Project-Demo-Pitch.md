@@ -1,0 +1,1 @@
+Hi and welcome to Food saver. We are team PowerPuff girls and for this project we are focusing on food waste
