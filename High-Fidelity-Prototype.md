@@ -34,6 +34,11 @@ We started the project using Php as a backend script. As this requires a server 
 These things stole a lot of time from the project development. After the problem with the server occurred, we made an effort to change to a more reliable database. A lot of research and time went to this as well, and in the end Daniel (tutor) managed to help us connect to Firebase, which was a much better option. With this we were able to run the project locally while connected to the database and was not yet depending on the unreliable UQ server. 
 However, Firebase is a NoSQL-based system, using JSON Trees instead of databases. Neither of the team members had worked with this before so it took some time to get used to this. We had some issues with indexing, as this was not a thing in the real time database, and tables being deleted when there was no content. As we focused on getting the functionality up, a lot of focus was not put on error handling. 
 
+![Imgur](https://i.imgur.com/xAsnYck.jpg?1)
+![Imgur](https://i.imgur.com/CghwxGR.jpg?1)
+
+Figures showing sections of the JSON Tree created in Firebase
+
 
 # Testing Protocol
 
