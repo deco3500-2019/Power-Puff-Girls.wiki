@@ -22,7 +22,22 @@ As the team developed the contextual bibliography individually, each individual 
 - Encourage food waste with a positive attitude instead of negative. E.g. aesthetics and creativity. 
 - Customization may influence the technology adoption for the users positively
   - Giving multiple choices to the users letting them customize short-term and long-term goals in different stages of purchase, storage and utilize.
-- Combining gamification consideration with new technology could also improve the effectiveness of interventions
+- The effect of gamification may enhance users’ daily behaviours change process.
+  - Combining gamification consideration with new technology could also improve the effectiveness of intervention.
+- Consisting of the provision of appropriate action knowledge and the usage of a public commitment and a goal-setting measure.
+  - It could be utilised for our design to influence university students with stronger binding force after they made a commitment publicly by using the system. 
+- Initiative should be placed first and foremost when design for the engaging reward system.
+  - The personalised information provided by the system will serve each individual to improve self-performance of targeted behaviour more effectively.
+- By using the bidirectional effect of planning and shopping routines, the amount of food waste can be predicted. 
+- User’s daily routine is affected by the sense of guilt and perceived behavioural control in terms of planning, shopping and cooking skills.
+  - Social pressure and guilty feeling could be used in moderation to engage the user to make behavioural changes.
+- Let the user developing self-awareness of the food waste issue.
+  - Providing the user the chance to record undesirable daily food waste behaviour and look back at them later when the whole food cycle ends.
+- Increase the perceived value of food by addressing the monetary, rational and utilisation values to the user.
+  - Strengthen the connection between the user with the food and let them be more precious about the food.
+- Reduce insecurities for the users by giving them certain answers with the source has credibility.
+  - The system should keep providing trustworthy information to help the users to enhance the determination of behaviour changing in daily practice.
+- Helping the user to make behaviour changing transform into sustainable behaviour.
 
 ### Future aspects of reducing food waste:
 - In order to reduce food waste different methods must be implemented depending on the country.
