@@ -1,14 +1,19 @@
 
 # Design (Marie)
 
+
+
+![Medium Fidelity Sketches](https://imgur.com/nshybcR.png)
+*Figure1. Sketches during the design progress*
+
 # Functionality(Kuan, Qisi)
 __Main Changes__
 ![Group discussion process](https://imgur.com/RTHge9J.png)
-*Figure1 Group discussion process*
+*Figure2. Group discussion process*
   
 
 ![Medium Fidelity Prototype](https://imgur.com/QlwGSdq.png)
-*Figure2 Overview of Medium Fidelity Prototype*
+*Figure3. Overview of Medium Fidelity Prototype*
 
 __Link to the Low Fidelity Prototype:__ https://www.figma.com/file/sWjfFNoQyk4Zz4ic5hUMtD/FoodWaste_2.0?node-id=7%3A395  
   
