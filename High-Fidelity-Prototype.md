@@ -22,7 +22,6 @@ This prototype was created alongside the Medium Fidelity Prototype
 ## Aim
 To get feedback on our functioning high fidelity prototype 
 
-## Tasks
 
 ## Post Use Interview 
 1. Do you understand the purpose of our application?
