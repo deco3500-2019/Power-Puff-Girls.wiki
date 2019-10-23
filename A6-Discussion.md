@@ -32,7 +32,7 @@ As the team developed the contextual bibliography individually, each individual 
 - Different methods like compost and reducing food storage temperatures has positive effects, but also negative such as increased electric bills and increase greenhouse gas emissions. 
 - While reducing food waste has mostly positive effects on the environment and the economy it can have a negative impact in countries whose main export is agriculture. 
 
-### Community impact in food waste management:
+### Community impacts in food waste management:
 - Create awareness in the community and encourage individuals to pay attention to the cause of food waste.
 - Promotion in the community composting provides technical assistance and education to help and encourage individual households to reduce food waste.
 - Having recipes for raising awareness of the food in the house; the aim of creating food based on the food that is available at home. 
