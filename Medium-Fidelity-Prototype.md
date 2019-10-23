@@ -5,7 +5,7 @@ After the first design iteration, the design team get down to create the medium 
 ![Group discussion process](https://imgur.com/RTHge9J.png)
 *Figure1. Group discussion process*
   
-__Main Changes__
+__Main Changes__  
 The six main functionalities have been made adjustments as discussed below:  
 - __Navigation__  
 Based on the evaluation result of the low fidelity prototype, the navigation was not clearly identified with the main features the team want to include in the proposed concept. It was a bit complex and lost connection with some of the features that were interconnected with the items users had. To be more specific, earlier we had two ways of Sharing function: 1) the user can swipe to the different directions on an item to make operation. When the swipe to the right, the “Used” function will appear. If the user swipe to the left, the “Share” function will be active. Then when the user clicks on “Share”, it will jump to a different page for more detailed information where the user can request and arrange to pick/drop up the food. 2) the independent Share page could be found at the navigation bar also provides share food function. The user could either choose to add an item to share with neighbours or request to pick up an item from others.  The other issue raised up from the user testing is that the mixture of checkbox and swipe operation confuse the user. Some of them did not realise the existence of the swipe function. Therefore, here we propose a new navigation bar with fewer navigation tabs focusing on Grocery list, Inventory, and Profile to give users a clean, easy, and direct navigation user experience.
