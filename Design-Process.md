@@ -43,3 +43,4 @@ The high fidelity prototype can be found at (Link:https://s4540545-ppg.uqcloud.n
 
 # Roles of Team Members
 
+https://trello.com/b/pQG3MPpw/functionality
