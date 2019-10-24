@@ -42,7 +42,13 @@ As a parallel to the process of creating the medium fidelity prototype, a high f
 The high fidelity prototype can be found at (Link:https://s4540545-ppg.uqcloud.net/), and more information about its development can be found at (Link:https://github.com/deco3500-2019/Power-Puff-Girls/wiki/High-Fidelity-Prototype)
 
 # Roles of Team Members
-### Priyanka Suresh Iyer
+### Priyanka 
 
 ### Tuva 
+
+### Marie
+
+### Kasey
+
+### Kuan
 
