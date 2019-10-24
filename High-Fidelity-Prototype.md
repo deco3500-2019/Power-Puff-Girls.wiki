@@ -45,7 +45,7 @@ The working prototype can be viewed at https://s4540545-ppg.uqcloud.net/.
 # Testing Protocol
 
 ## Aim
-To get feedback on our functioning high fidelity prototype 
+The aim of the prototype testing session To get feedback on our functioning high fidelity prototype 
 
 
 ## Post Use Interview 
