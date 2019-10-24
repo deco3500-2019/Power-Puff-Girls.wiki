@@ -104,3 +104,72 @@ You will now be given a set of tasks that we want you to complete using this app
 
 
 # Evaluation
+We recruited 4 users to participate in testing. The insights from the sessions are summarised below alongside quotes. 
+
+__Design__
+
+_"The the color is ugly."_
+
+We received some feedback on the visuals of the app. All the comments were subjective and preference based. In the future, maybe themes can be made available so users are allowed a certain degree of customisation in terms of colour. Otherwise, the increased ease of use observed in users during the sessions validated the design changes. We believe that simplifying the interface not only rid it of clutter but made the user experience better. 
+
+__Functions and Features__
+
+_"Maybe it could tell you about eco friendly products or even that you have been eco friendly if you buy those products"_
+
+_"Using machine learning it could track my profile and tell me if I’m eating too few veggies"_
+
+_"Recommend the quality of food by serving size so that I won’t overbuy the food. "_
+
+These were user suggestions for what else the app could do or even what it could do differently. Many suggestions were outside the scope of this project, such as dietary recommendations since our domain is food waste and it is behaviours associated with food waste that we are targeting in users. We would need to do much more research to link dietary recommendations or product recommendations to food waste in individuals. The last quote could be argued to be within the scope of this project but for now we depend on the users to learn what they are wasting from the app and adjust their buying habits; This would be driven by the motivating features of the app. 
+
+_Navigation_
+
+_"All navigation was easy except the select button. Struggled with finding it for the multi-select task. The placement of this "button" seemed detached from the rest."_
+
+_"The select button could be replaced by hard press selection and instead at that location on screen there could be a plus sign representing add "_
+
+_"Are we able to search the inventory?"_
+
+Users primarily had issues with selecting items in the inventory. This might also be attributed to the grocery interface and the inventory interface differing in this regard. This is a kink we will need to iron out. The select function not only needs to be readily apparent to users, we need to have it behave similarly to other apps that people are familiar with so it is not a complete departure from the norm. The last quote brought up something we had completely overlooked, searching the inventory. We did not anticipate that users would want to do this, it will need to be taken into consideration and implemented in this project.
+
+_Icons_
+
+Unlike with our previous prototype, the icons were well received. This needed to be noted as there was some confusion in all the testing sessions for the low fidelity prototype due to the use of unfamiliar icons apart from the crowded interface.
+
+_Social Aspect: Tips_
+
+_"Organise the tips into different categories."_  
+
+The fidelity of the prototype interfered with our ability to full communicate this aspect of our prototype. We did still receive some usable feedback, organising tips into categories will also need to be implemented for recipes once that page is created. 
+
+_Profile Page_
+
+_"Should show your habits. How much you've used and how much you've wasted. Also show the nutritions you have consumed would be great. Like calorie intake"_
+_"Percentage of how many vegetables vs meat they have consumed "_
+This was, as explained previously, outside the scope of this project.
+
+_"It would be good to show the price of the food I bought.  "_
+This quote tracks back to our initial consideration of a money loss metric.
+
+_"Maybe show the history about what food did I buy, used, and throw "_
+A valid suggestion.
+
+The profile page was left almost blank in the prototype save for the use and throw pie chart to demonstrate that it tracked that information. This was done because we wanted to learn what users would want on this page. We received a lot of feedback on what users would want to see on this page. This page would also be where we would incentivise usage so it was important to consult users. 
+
+_Incentive System_
+
+_"The function that motivates the most is the inventory which shows mow long you have left before the expiration day of an item."_
+
+_"If they track your use and throw maybe the app could tell you how many kids in Africa it would feed."_
+
+Since the start of this project, we wished to learn what motivated users and what would encourage them to use our app with regularity. As with our previous testing session, our users indicated that the inventory function would definitely help but they also brought us novel suggestions to implement on the user profile.
+
+_Gamification_
+
+_"Competition, link it to social media and you could have a leader board for least food wasters since you can sign in with Facebook"_
+
+_"There could be a small game where you collect energy for how long you’re using the app and you can feed a virtual plant and after sometime you can plant a tree in real life with your usage. This is addictive and makes people feel good, charitable causes would be a motivator "_
+
+Users, unexpectedly, threw in some ideas of gamification. This could also be a motivating feature, something we did not consider. Additionally, they brought up charitable causes as motivators. These are quite interesting and will require further research.
+
+From this testing session, many issues that were brought to our attention were related to the fidelity of the prototype and the limited functionality it offered rather than criticism regarding holes in our concept. Fortunately, we created a high fidelity prototype that could overcome the limitations of this prototype and allow us to test our application with higher functionality. We also received comments on issues we were already tackling in the high fidelity prototype. As an example, a user asked how they would be able to trust tips and recipes they found on the app: We were already in the process of building a rating system for the tips that would place the highest rated tips at the top of the list. We will take what we can from these insights and try to apply it to the high fidelity prototype. Given that they were developed together gives us limited time to take all the insights into account. 
