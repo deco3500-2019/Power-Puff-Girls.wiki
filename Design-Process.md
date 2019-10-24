@@ -42,12 +42,11 @@ As a parallel to the process of creating the medium fidelity prototype, a high f
 The high fidelity prototype can be found at (Link:https://s4540545-ppg.uqcloud.net/), and more information about its development can be found at (Link:https://github.com/deco3500-2019/Power-Puff-Girls/wiki/High-Fidelity-Prototype)
 
 # Roles of Team Members
-### Priyanka 
-**Team Lead**
+### Priyanka - Project Lead
 - Delegated tasks and organised due dates
 - Created Initial Inquiry for preliminary user research
 - Collaborated on the creation of the Medium Fidelity Prototype
-- Contributed to all protocols
+- Contributed to all Testing protocols
 - Tested Prototypes 1 and 2
 
 ### Tuva 
