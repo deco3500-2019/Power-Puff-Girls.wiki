@@ -122,27 +122,27 @@ _"Recommend the quality of food by serving size so that I won’t overbuy the fo
 
 These were user suggestions for what else the app could do or even what it could do differently. Many suggestions were outside the scope of this project, such as dietary recommendations since our domain is food waste and it is behaviours associated with food waste that we are targeting in users. We would need to do much more research to link dietary recommendations or product recommendations to food waste in individuals. The last quote could be argued to be within the scope of this project but for now we depend on the users to learn what they are wasting from the app and adjust their buying habits; This would be driven by the motivating features of the app. 
 
-_Navigation_
+__Navigation__
 
 _"All navigation was easy except the select button. Struggled with finding it for the multi-select task. The placement of this "button" seemed detached from the rest."_
 
-_"The select button could be replaced by hard press selection and instead at that location on screen there could be a plus sign representing add "_
+_"The select button could be replaced by hard press selection and instead at that location on screen there could be a plus sign representing add"_
 
 _"Are we able to search the inventory?"_
 
 Users primarily had issues with selecting items in the inventory. This might also be attributed to the grocery interface and the inventory interface differing in this regard. This is a kink we will need to iron out. The select function not only needs to be readily apparent to users, we need to have it behave similarly to other apps that people are familiar with so it is not a complete departure from the norm. The last quote brought up something we had completely overlooked, searching the inventory. We did not anticipate that users would want to do this, it will need to be taken into consideration and implemented in this project.
 
-_Icons_
+__Icons__
 
 Unlike with our previous prototype, the icons were well received. This needed to be noted as there was some confusion in all the testing sessions for the low fidelity prototype due to the use of unfamiliar icons apart from the crowded interface.
 
-_Social Aspect: Tips_
+__Social Aspect: Tips__
 
 _"Organise the tips into different categories."_  
 
 The fidelity of the prototype interfered with our ability to full communicate this aspect of our prototype. We did still receive some usable feedback, organising tips into categories will also need to be implemented for recipes once that page is created. 
 
-_Profile Page_
+__Profile Page__
 
 _"Should show your habits. How much you've used and how much you've wasted. Also show the nutritions you have consumed would be great. Like calorie intake"_
 _"Percentage of how many vegetables vs meat they have consumed "_
@@ -156,7 +156,7 @@ A valid suggestion.
 
 The profile page was left almost blank in the prototype save for the use and throw pie chart to demonstrate that it tracked that information. This was done because we wanted to learn what users would want on this page. We received a lot of feedback on what users would want to see on this page. This page would also be where we would incentivise usage so it was important to consult users. 
 
-_Incentive System_
+__Incentive System__
 
 _"The function that motivates the most is the inventory which shows mow long you have left before the expiration day of an item."_
 
@@ -164,7 +164,7 @@ _"If they track your use and throw maybe the app could tell you how many kids in
 
 Since the start of this project, we wished to learn what motivated users and what would encourage them to use our app with regularity. As with our previous testing session, our users indicated that the inventory function would definitely help but they also brought us novel suggestions to implement on the user profile.
 
-_Gamification_
+__Gamification__
 
 _"Competition, link it to social media and you could have a leader board for least food wasters since you can sign in with Facebook"_
 
