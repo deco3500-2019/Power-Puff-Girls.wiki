@@ -43,7 +43,32 @@ The working prototype can be viewed at https://s4540545-ppg.uqcloud.net/.
 
 As a side note, the testing session was a hard time for the application. Everything was working fine before this, but after users removed whole lists and tried different functions, things started having errors. This was an important lession for the coders for future work about error handling, but unfortunately there was no time to correct these errors. For example is the grocery list not displaying the items added anymore, and the inventory works at various times. We experienced Firebase to be a bit shaky, but not implementing error handling or take empty tables into considerations was definitely a part of the issue. We apologise for any inconvenience for this, but we were able to display a working prototype at the day of the showcase. 
 
+# Design
 
+The design was heavily based on the design from the medium-fidelity prototype since this prototype would mainly display the functionality. Some changes were made, however, to better suit the functionality and to better present the social aspects of some of the pages.
+
+On the front page, a new font was added to make the app name or logo stand out more. The font chosen for this purpose was Lobster because of its fun expression and its uniqueness compared to the other fonts used. On the grocery list page, it was made so that when an item was selected using the checkbox, that item was made transparent to highlight for the user that this item had been selected already. These were the only small changes that were made different from the previous prototype.
+
+The tips page was redone with the addition of profile names and images to indicate who a specific comment was from and to bring the social aspect of the app more apparent. A tester indicated that it didn't feel social enough when no information regarding the poster was present, so this was of course changes accordingly. Also, to further enhance the social aspect we added a rating system with the use of thumps icons to either upvote or downvote a comment. The highest-rated comment will appear on the top of that specific item tips page. Further changes were the switch from a yellow background to a white on the comments itself since this helped bring the comments out from the background. In addition, the supplementary yellow was used to divide the comment from the rating and to show the item name underneath the title. 
+
+The other page that was redone for this prototype was the profile page. Here the profile page was added just beneath the title to indicate whos profile page this was. The graph was added with new colors that were chosen from the color scheme. Also, underneath the graph, the "used" and "thrown" numbers were displayed separately with a yellow border in between to separate them. Lastly, the boxes that contained the graph and the info was made white to bring them out from the background. 
+
+![Imgur](https://imgur.com/vPQmor3.jpg)
+
+The icons used for this prototype was from fontawesome.com and was installed on the app using npm. The reason being that these icons were similar to the ones used in the medium-fidelity prototype and they were available with react JS. Also, the icons used in the other prototypes were from Figma itself and therefore difficult to incorporate in comparison.  
+https://github.com/FortAwesome/react-fontawesome
+
+The graph used on the profile page was from react minimal pie chart which was a fast and easy way to integrate a graph. This addition was also installed using npm.
+https://www.npmjs.com/package/react-minimal-pie-chart
+
+Lastly, the images used for the profile pictures were from pexels.com and can be found here:
+
+https://www.pexels.com/photo/man-wearing-black-zip-up-jacket-near-beach-smiling-at-the-photo-736716/
+
+https://www.pexels.com/photo/women-s-white-and-black-button-up-collared-shirt-774909/
+
+https://www.pexels.com/photo/smiling-man-in-front-of-green-plants-2078265/
+    
 # Testing Protocol
 
 ## Aim
