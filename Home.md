@@ -7,4 +7,7 @@ This wiki has the following files:
 - Insights and Design Review from Prototype 1
 - Medium Fidelity Prototype Documentation 
 - High Fidelity Prototype Documentation 
+- Project Demo Pitch
+- Discussion for A6
+- Other Discussion Pages 
 ---
