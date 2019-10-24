@@ -1,4 +1,6 @@
+# Poster of the Design Process
 ![Imgur](https://imgur.com/DePRElP.jpg)
+
 # Problem Space
 
 Food waste is a global issue that occurs at all stages of the food supply chain. Team PowerPuff Girls decided to target consumer food waste, specifically that of individuals. Through initial interviews with people - individuals - we established that food waste occurred in their lives due to very specific reasons. These reasons are:
@@ -39,6 +41,8 @@ As a parallel to the process of creating the medium fidelity prototype, a high f
 - Login page to ensure content is shared amongst users
 The high fidelity prototype can be found at (Link:https://s4540545-ppg.uqcloud.net/), and more information about its development can be found at (Link:https://github.com/deco3500-2019/Power-Puff-Girls/wiki/High-Fidelity-Prototype)
 
-INSERT SCREENSHOT HERE
-
 # Roles of Team Members
+### Priyanka Suresh Iyer
+
+### Tuva 
+
