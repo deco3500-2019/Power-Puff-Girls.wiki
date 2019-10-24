@@ -42,5 +42,39 @@ As a parallel to the process of creating the medium fidelity prototype, a high f
 The high fidelity prototype can be found at (Link:https://s4540545-ppg.uqcloud.net/), and more information about its development can be found at (Link:https://github.com/deco3500-2019/Power-Puff-Girls/wiki/High-Fidelity-Prototype)
 
 # Roles of Team Members
+### Priyanka 
+**Team Lead**
+- Delegated tasks and organised due dates
+- Created Initial Inquiry for preliminary user research
+- Collaborated on the creation of the Medium Fidelity Prototype
+- Contributed to all protocols
+- Tested Prototypes 1 and 2
 
-https://trello.com/b/pQG3MPpw/functionality
+### Tuva 
+- Contributed to all Testing Protocols
+- Collaborated on the creation of the High Fidelity Prototype
+	- Main Functionality
+	- Server Communication
+- Tested Prototypes 1 and 3
+
+### Marie
+- Created colour scheme for project
+- Contributed to all Testing Protocols
+- Collaborated on the creation of the High Fidelity Prototype (Front End and some Back End)
+- Designed the Team Poster
+- Tested Prototypes 1 and 2
+
+For a more detailed overview of the collaboration on the high fidelity prototype, task breakdowns can be seen at https://trello.com/b/pQG3MPpw/functionality
+
+### Kasey
+- Collaborated on the creation and design of the Low Fidelity Prototype
+- Contributed to Low Fidelity and Medium Fidelity Testing Protocol
+- Collaborated on the creation of the Medium Fidelity Prototype
+- Tested Prototype 2
+
+### Kuan
+- Collaborated on the creation and design of the Low Fidelity Prototype
+- Contributed to Low Fidelity and Medium Fidelity Testing Protocol
+- Collaborated on the creation of the Medium Fidelity Prototype
+- Tested Prototype 2
+
