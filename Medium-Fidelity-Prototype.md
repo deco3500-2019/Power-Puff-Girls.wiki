@@ -36,7 +36,7 @@ When we were deciding on a color scheme for our concept the most obvious choice 
 The background for the app was made based on the colors from the color scheme. It was decided to make a gradient since this was something that was frequently seen in other apps when we were looking for inspiration. With this background image we looked for an image to use for the frontpage. When this image was found we deleted the original background and replaced it with our own gradient.  
 
 ![Imgur](https://imgur.com/iLfKFvZ.png)
-*Figure 3. Color scheme
+*Figure 3. Color scheme*
 
 The main font we chose as the body text was open sans which is a very user-friendly and good-looking sans serif font. We also supplemented with Roboto on those places that needed a bolder font in order to make the text more visible. 
 
