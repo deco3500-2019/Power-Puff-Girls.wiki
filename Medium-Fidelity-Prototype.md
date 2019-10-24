@@ -1,7 +1,7 @@
 # Creating the Prototype
 After the first design iteration, the design team get down to create the medium fidelity prototype and aim to focus on some of the main features in the application. In the last prototype, we had more clear concept based on users' feedback on the features. The team discuss together during week 10, we decided to focus on some of the features: navigation, the grocery and inventory lists, tips, and incentive system to expand the functionality in detail. On the other hand, we also worked on combining and narrowing down the complexity steps for users to go back and forth in the application. The decision made in the meeting has been shown in Figure 1.
 
-# Functionality(Kuan, Qisi)
+# Functionality
 ![Group discussion process](https://imgur.com/RTHge9J.png)
 *Figure1. Group discussion process*
   
