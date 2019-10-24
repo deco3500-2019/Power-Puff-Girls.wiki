@@ -1,4 +1,4 @@
-![Imgur](https://imgur.com/DePRElP)
+![Imgur](https://imgur.com/DePRElP.jpg)
 # Problem Space
 
 Food waste is a global issue that occurs at all stages of the food supply chain. Team PowerPuff Girls decided to target consumer food waste, specifically that of individuals. Through initial interviews with people - individuals - we established that food waste occurred in their lives due to very specific reasons. These reasons are:
