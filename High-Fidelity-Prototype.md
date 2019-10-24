@@ -45,8 +45,11 @@ The working prototype can be viewed at https://s4540545-ppg.uqcloud.net/.
 # Testing Protocol
 
 ## Aim
-The aim of the prototype testing session To get feedback on our functioning high fidelity prototype 
-
+The aim of the prototype testing session was to test
+  - The learnablitiy 
+  - The usablitiy 
+  - General feedback on the design 
+of a working prototype. 
 
 ## Post Use Interview 
 1. Do you understand the purpose of our application?
