@@ -39,6 +39,8 @@ However, Firebase is a NoSQL-based system, using JSON Trees instead of databases
 
 Figures showing sections of the JSON Tree created in Firebase
 
+The working prototype can be viewed at https://s4540545-ppg.uqcloud.net/. 
+
 
 # Testing Protocol
 
