@@ -48,6 +48,7 @@ The high fidelity prototype can be found at (Link:https://s4540545-ppg.uqcloud.n
 - Collaborated on the creation of the Medium Fidelity Prototype
 - Contributed to all Testing protocols
 - Tested Prototypes 1 and 2
+- Contributed to app design
 
 ### Tuva 
 - Contributed to all Testing Protocols
@@ -70,10 +71,12 @@ For a more detailed overview of the collaboration on the high fidelity prototype
 - Contributed to Low Fidelity and Medium Fidelity Testing Protocol
 - Collaborated on the creation of the Medium Fidelity Prototype
 - Tested Prototype 2
+- Contributed to app design
 
 ### Kuan
 - Collaborated on the creation and design of the Low Fidelity Prototype
 - Contributed to Low Fidelity and Medium Fidelity Testing Protocol
 - Collaborated on the creation of the Medium Fidelity Prototype
 - Tested Prototype 2
+- Contributed to app design
 
