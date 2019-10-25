@@ -105,9 +105,7 @@ _"Recipes is quite important for me at least. If you create a recipe, do you hav
 
 _"...you have the recipes and the tips that would be useful. Maybe like an expiry date like reminding you to eat it."_
 
-Users tied their food usage to recipes i.e. how they were using the food. This seems obvious but it was unexpected to learn that if not prompted be recipes by their everyday interactions, their motivation to use items drops.
-
-All users understood the purpose of Food Saver. It was particularly interesting to see that every user valued a different feature of the app while acknowledging that the other features were also needed. The design of the app was appreciated by all users of this testing session but several comments from the medium fidelity testing session indicated that the colours that were present may be overwhelming or too prominent in the app, something that will need to be addressed. As discussed in the medium fidelity test results, creating themes that users could choose from would be a good way to make the design more appealing to a wider audience, especially if the colour scheme will be a deal breaker that affects a user's ability to use the app. 
+Users tied their food usage to recipes i.e. how they were using the food. This seems obvious but it was unexpected to learn that if not prompted be recipes by their everyday interactions, their motivation to use items drops. 
 
 __Motivation__
 
@@ -127,12 +125,22 @@ __Profile__
 
 _"It would be useful on the flip side when you come in and see what’s thrown, that way you can know what to not buy"_
 
-_"I would like to see the items I have used and thrown"_
+_"I would like to see the items I have used and thrown. If you want to look for a trend, that would be interesting to look at."_
 
 Users wanted access to specific items they had thrown away. They were either willing to identify trends themselves in their use and throw behaviours or wanted the app to do it for them. This made sense, once again the profile page was intended to draw criticism and comments of this nature so we would have a clearer idea of what to include here.
 
+As expected, the profile page drew a lot of attention from users, particularly because it was not complete. This is because our goals specifically targeted the implementation of social technologies which lead to the persuasive aspect of this design to take a back seat; This did not mean we did not explore the possible features we could implement on the profile page to motivate regular and dedicated use. 
+
 __Gamification__
 
-_""_
+_"On my watch there is achievements, gameifying it might be interesting to do the same on this app. You get badges in the app."_
 
-As expected, the profile page drew a lot of attention from users, particularly because it was not complete. This is because our goals specifically targeted the implementation of social technologies which lead to the persuasive aspect of this design to take a back seat; This did not mean we did not explore the possible features we could implement on the profile page to motivate regular and dedicated use. 
+We received more recommendations to gameify our app as a motivating feature. We did not see this with our first iteration. It seems that the more we refine our concept, the more engaged users are in giving us feedback. Gamification, as explained previously, was not a front runner for this application but it looks like it will have to be in consideration for the next iteration of this app.  
+
+# Conclusion
+
+All users understood the purpose of Food Saver. It was particularly interesting to see that every user valued a different feature of the app while acknowledging that the other features were also needed. The design of the app was appreciated by all users of this testing session but several comments from the medium fidelity testing session indicated that the colours that were present may be overwhelming or too prominent in the app, something that will need to be addressed. As discussed in the medium fidelity test results, creating themes that users could choose from would be a good way to make the design more appealing to a wider audience, especially if the colour scheme will be a deal breaker that affects a user's ability to use the app. 
+
+We also received feedback on how displaying items in categories in the inventory might be worthwhile. Our limited database of items for this prototype lead us to not consider the possibilities of buying more than one kind of same item. For example, some cheeses last longer than others and each of them could be listed under an umbrella category of cheese. The individual cheeses that the user had could be made available to them when they wanted it. We can only cross this bridge with further development and it is expected that the application will also undergo design changes as these suggestions are implemented.
+
+In conclusion, most user feedback has served to improve our understanding of the users and improved our implementation. We leave the unimplemented features for developers who may pick up this project in the future. Over the course of completing this project we have learnt more than we could have hoped for about this domain, user behaviour and related domains and practices that could vastly improve the applications we create. 
