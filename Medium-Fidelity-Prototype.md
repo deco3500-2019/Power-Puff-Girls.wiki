@@ -27,7 +27,7 @@ Since many of the resting users have indicated that the recipe recommendation is
 
 
 
-# Design (Marie)
+# Design
 ![Medium Fidelity Sketches](https://imgur.com/nshybcR.png)
 *Figure2. Sketches during the design progress*
 
