@@ -87,4 +87,52 @@ of a working prototype.
 6. What else could motivate you to manage your food better?
 7. Any other comments?
 
-# Insights from Testing
+# Feedback from users
+
+The testing session for our high fidelity prototype was conducted differently than those for our low and medium fidelity prototypes. For the previous testing sessions, we had to create tasks for the user to complete in order to assess our app but the increased functionality offered by our high fidelity prototype allowed us to offer users free rein of the app. We observed their use of the app and answered their questions or doubts when necessary, it was like a teaching process which in itself indicates that we might need to include an overlay tutorial that informs them of what the app can do. As with the first two prototypes, the results of a post use interview are summarised below. 
+
+__Grocery List__
+
+_"Normally I would add what I bought from a paper list. But I think its very relevant in these times."_
+
+Questions about using the app were to explore how users would react to the features that were available to them. The Grocery list was included to make tracking the inventory easier for the user. Results from early user interviews told us that people were unwilling to spend time taking stock of what they had. This could easily be bypassed by giving them a function that would track what they were buying. It was important to understand the shopping behaviours of users. More than half of all users that we interacted with over the course of this project made grocery lists either on paper or the note app on their phone or a multitasking organisation app that they used to make list. It was interesting that none of them used a dedicated grocery list app but that they were willing to use technology to serve this purpose. 
+
+Additionally, we proposed a scanning function for the rest who impulse shopped frequently or just made mental notes of things to buy. This feature, when implemented would scan the users' receipts and populate their inventory still recording dates of purchase and corresponding expiry dates. 
+
+__Recipes__
+
+_"Recipes is quite important for me at least. If you create a recipe, do you have to find each and every ingredient, would it remove it from the inventory? That would be useful. "_
+
+_"...you have the recipes and the tips that would be useful. Maybe like an expiry date like reminding you to eat it."_
+
+Users tied their food usage to recipes i.e. how they were using the food. This seems obvious but it was unexpected to learn that if not prompted be recipes by their everyday interactions, their motivation to use items drops.
+
+All users understood the purpose of Food Saver. It was particularly interesting to see that every user valued a different feature of the app while acknowledging that the other features were also needed. The design of the app was appreciated by all users of this testing session but several comments from the medium fidelity testing session indicated that the colours that were present may be overwhelming or too prominent in the app, something that will need to be addressed. As discussed in the medium fidelity test results, creating themes that users could choose from would be a good way to make the design more appealing to a wider audience, especially if the colour scheme will be a deal breaker that affects a user's ability to use the app. 
+
+__Motivation__
+
+_"If I’m planning to go out I’ll have an overview of what I have so that I know that I need to go home and cook."_
+
+_"The problem is that is when I know it's gonna go bad I don’t feel motivated to use it."_
+
+_"What about the expiry date? Are there any plans for this?"_
+
+_"Maybe like an expiry date like reminding you to eat it. "_
+
+It was clear to us that different users responded to different stimulus. Individuals that were already motivated to prevent their food waste were happy to use the inventory function actively and inform their choices on eating. While others needed an extra push:
+- a reminder notification that things were going bad.
+- a suggestion of recipes they could use quickly that would prevent those items being thrown away.
+
+__Profile__
+
+_"It would be useful on the flip side when you come in and see what’s thrown, that way you can know what to not buy"_
+
+_"I would like to see the items I have used and thrown"_
+
+Users wanted access to specific items they had thrown away. They were either willing to identify trends themselves in their use and throw behaviours or wanted the app to do it for them. This made sense, once again the profile page was intended to draw criticism and comments of this nature so we would have a clearer idea of what to include here.
+
+__Gamification__
+
+_""_
+
+As expected, the profile page drew a lot of attention from users, particularly because it was not complete. This is because our goals specifically targeted the implementation of social technologies which lead to the persuasive aspect of this design to take a back seat; This did not mean we did not explore the possible features we could implement on the profile page to motivate regular and dedicated use. 
